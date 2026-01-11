@@ -1,0 +1,245 @@
+```html
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Account Profile - Calidad Vannes</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#11d452", // match your other dark screens
+              "brand-deep": "#0D1F1A", // deep green background
+              "brand-gold": "#D4AF37", // gold accent
+              "brand-soft-green": "#88B04B", // light green accent
+              "card-dark": "#162b24",
+              "border-dark": "rgba(255,255,255,0.10)",
+              "surface-dark": "rgba(255,255,255,0.05)",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+
+  <body class="bg-brand-deep text-white">
+    <!-- ✅ Match other screens: max width 480 centered -->
+    <div class="relative flex min-h-screen w-full max-w-[480px] mx-auto flex-col bg-brand-deep overflow-x-hidden shadow-sm">
+      <!-- TopAppBar -->
+      <div
+        class="flex items-center px-4 py-6 justify-between sticky top-0 bg-brand-deep/80 backdrop-blur-md z-10 border-b border-border-dark"
+      >
+        <a href="index.html" class="flex size-10 shrink-0 items-center justify-center rounded-full bg-white/5 border border-border-dark">
+          <span class="material-symbols-outlined text-white">arrow_back_ios_new</span>
+        </a>
+
+        <h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center font-display">
+          Account Profile
+        </h2>
+
+        <div class="flex w-10 items-center justify-end">
+          <button class="flex size-10 items-center justify-center rounded-full bg-white/5 border border-border-dark text-white">
+            <span class="material-symbols-outlined">settings</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ProfileHeader -->
+      <div class="flex p-4 flex-col items-center">
+        <div class="relative">
+          <div
+            class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-primary/20 shadow-xl"
+            data-alt="User profile avatar of Alex Vannes"
+            style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZczrjbTcJ0OL0eb_fO2906OYKGDxQhYTDumJHRO4ydQ1LeYOmfWsvdXlVAhcwLpQe5rzIFVnBpnzjX5QsIgt7_lkD9NrWrpBIVX2uvNkRFiAzszef9vksGXTB0ruxV4yqriih7USQBuhf8nVJk6weG1b-CdZB7LTUaBUhaW051oRCIVMMMWPTRCWSYw7wKohiNkCa0BHKTvWpjsw9p5_iGHaLr_xfqUYR61lROQqypwFGVtT0HANBL1wjLuzka01Xi84h05Lhv90D");'
+          ></div>
+
+          <button class="absolute bottom-1 right-1 bg-primary size-8 rounded-full border-4 border-brand-deep flex items-center justify-center">
+            <span class="material-symbols-outlined text-brand-deep text-sm font-bold">edit</span>
+          </button>
+        </div>
+
+        <div class="mt-4 flex flex-col items-center">
+          <h1 class="text-2xl font-bold leading-tight tracking-tight text-center font-display">Volcano_Expr</h1>
+
+          <div class="flex items-center gap-1.5 mt-1">
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings: 'FILL' 1">stars</span>
+            <p class="text-brand-gold text-sm font-semibold uppercase tracking-wider">Gold Loyalty Member</p>
+          </div>
+
+          <p class="text-white/60 text-sm mt-1">Member since April 2023</p>
+        </div>
+      </div>
+
+      <!-- Section: Account Menu -->
+      <div class="mt-4">
+        <h3 class="text-white/60 text-xs font-bold uppercase tracking-[0.1em] px-6 mb-3">General Settings</h3>
+
+        <div class="space-y-2 px-4">
+          <!-- Order History -->
+          <div class="flex items-center gap-4 bg-white/5 px-4 py-4 rounded-xl border border-border-dark shadow-sm active:scale-95 transition-transform">
+            <div class="text-primary flex items-center justify-center rounded-full bg-primary/10 shrink-0 size-11">
+              <span class="material-symbols-outlined">shopping_bag</span>
+            </div>
+            <div class="flex-1">
+              <p class="font-semibold text-base">Order History</p>
+              <p class="text-xs text-white/60">12 completed orders</p>
+            </div>
+            <span class="material-symbols-outlined text-white/40">chevron_right</span>
+          </div>
+
+          <!-- Verification Status -->
+          <div class="flex items-center gap-4 bg-white/5 px-4 py-4 rounded-xl border border-border-dark shadow-sm active:scale-95 transition-transform">
+            <div class="text-primary flex items-center justify-center rounded-full bg-primary/10 shrink-0 size-11">
+              <span class="material-symbols-outlined">verified_user</span>
+            </div>
+            <div class="flex-1">
+              <p class="font-semibold text-base">Verification Status</p>
+              <div class="flex items-center gap-1">
+                <div class="size-1.5 rounded-full bg-primary"></div>
+                <p class="text-xs text-primary font-medium">Verified Level 2</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-white/40">chevron_right</span>
+          </div>
+
+          <!-- Saved Addresses -->
+          <div class="flex items-center gap-4 bg-white/5 px-4 py-4 rounded-xl border border-border-dark shadow-sm active:scale-95 transition-transform">
+            <div class="text-primary flex items-center justify-center rounded-full bg-primary/10 shrink-0 size-11">
+              <span class="material-symbols-outlined">location_on</span>
+            </div>
+            <div class="flex-1">
+              <p class="font-semibold text-base">Saved Addresses</p>
+              <p class="text-xs text-white/60">Home, Office, Studio</p>
+            </div>
+            <span class="material-symbols-outlined text-white/40">chevron_right</span>
+          </div>
+
+          <!-- Payment Methods (adjusted for this project: cash only) -->
+          <div class="flex items-center gap-4 bg-white/5 px-4 py-4 rounded-xl border border-border-dark shadow-sm active:scale-95 transition-transform">
+            <div class="text-primary flex items-center justify-center rounded-full bg-primary/10 shrink-0 size-11">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+            <div class="flex-1">
+              <p class="font-semibold text-base">Payment Method</p>
+              <p class="text-xs text-white/60">Cash on pickup / delivery</p>
+            </div>
+            <span class="material-symbols-outlined text-white/40">chevron_right</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Preferences Section -->
+      <div class="mt-8">
+        <h3 class="text-white/60 text-xs font-bold uppercase tracking-[0.1em] px-6 mb-3">Preferences</h3>
+
+        <div class="px-4">
+          <div class="flex items-center gap-4 bg-white/5 px-4 py-4 rounded-xl border border-border-dark shadow-sm">
+            <div class="text-primary flex items-center justify-center rounded-full bg-primary/10 shrink-0 size-11">
+              <span class="material-symbols-outlined">dark_mode</span>
+            </div>
+            <div class="flex-1">
+              <p class="font-semibold text-base">Switch to Light Mode</p>
+            </div>
+
+            <div class="relative inline-flex items-center cursor-pointer">
+              <input checked class="sr-only peer" type="checkbox" />
+              <div
+                class="w-11 h-6 bg-white/10 peer-focus:outline-none rounded-full peer
+                       peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full
+                       after:content-[''] after:absolute after:top-[2px] after:start-[2px]
+                       after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all
+                       peer-checked:bg-primary"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer / Logout -->
+      <div class="mt-auto px-4 pt-12 pb-28 flex flex-col gap-4">
+        <button class="w-full bg-primary text-brand-deep font-bold h-14 rounded-full flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+          <span class="material-symbols-outlined">logout</span>
+          Logout
+        </button>
+
+        <p class="text-center text-white/40 text-xs font-medium">
+          Calidad Vannes Boutique v2.4.0
+        </p>
+      </div>
+
+      <!-- ✅ BottomNavBar (exactly as your other screens) -->
+      <div
+        class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-brand-deep/90 backdrop-blur-lg border-t border-white/10 px-8 py-4 flex justify-between items-center z-50"
+      >
+        <a href="index.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+          </button>
+        </a>
+        <a href="shop.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">search</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Shop</span>
+          </button>
+        </a>
+
+        <a href="cart.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Cart</span>
+          </button>
+        </a>
+
+        <!-- Active tab: Account -->
+         <a href="account.html">
+           <button class="text-primary flex flex-col items-center gap-1">
+             <span class="material-symbols-outlined">person</span>
+             <span class="text-[10px] font-bold uppercase tracking-widest">Account</span>
+           </button>
+         </a>
+      </div>
+
+      <!-- Screen Spacer for scroll content if needed -->
+      <div class="h-10 bg-brand-deep"></div>
+    </div>
+  </body>
+</html>
+```

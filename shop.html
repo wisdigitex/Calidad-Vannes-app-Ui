@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Filter &amp; Sort - Calidad Vannes (Dark Palette)</title>
+
+    <!-- Material Symbols -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#11d452", // Theme green (CTA)
+              "brand-deep": "#0D1F1A", // Deep green background
+              "brand-gold": "#D4AF37", // Gold accent
+              "brand-soft-green": "#88B04B", // Light green accent
+              "surface-dark": "rgba(255,255,255,0.05)", // Card surface
+              "border-dark": "rgba(255,255,255,0.10)", // Border on dark
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* Make the select arrow match the dark palette (replaces the old green arrow image) */
+      .custom-select {
+        appearance: none;
+        background-image: linear-gradient(45deg, transparent 50%, rgba(255, 255, 255, 0.75) 50%),
+          linear-gradient(135deg, rgba(255, 255, 255, 0.75) 50%, transparent 50%),
+          linear-gradient(to right, transparent, transparent);
+        background-position: calc(100% - 18px) calc(50% - 3px), calc(100% - 13px) calc(50% - 3px),
+          calc(100% - 2.5rem) 0.5rem;
+        background-size: 6px 6px, 6px 6px, 1px 2.5rem;
+        background-repeat: no-repeat;
+      }
+    </style>
+
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+
+  <!-- ✅ Now uses the SAME dark palette as your dark home screen -->
+  <body class="bg-brand-deep text-white font-display">
+    <div class="relative flex min-h-screen w-full flex-col max-w-[480px] mx-auto shadow-2xl bg-brand-deep">
+      <!-- TopAppBar -->
+      <header class="sticky top-0 z-50 bg-brand-deep/90 backdrop-blur-md border-b border-border-dark">
+        <div class="flex items-center p-4 pb-2 justify-between">
+          <button class="flex size-10 items-center justify-center rounded-full hover:bg-white/5">
+            <span class="material-symbols-outlined text-white">arrow_back_ios_new</span>
+          </button>
+
+          <h2 class="text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">
+            Calidad Vannes
+          </h2>
+
+          <div class="flex w-10 items-center justify-end">
+            <button class="flex size-10 items-center justify-center rounded-full hover:bg-white/5">
+              <span class="material-symbols-outlined text-white">search</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="px-4 pt-2">
+          <div class="flex border-b border-border-dark gap-8">
+            <a
+              class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-white pb-[13px] pt-4"
+              href="#"
+            >
+              <p class="text-sm font-bold leading-normal tracking-wide">All</p>
+            </a>
+            <a
+              class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-white/60 pb-[13px] pt-4"
+              href="#"
+            >
+              <p class="text-sm font-bold leading-normal tracking-wide">Popular</p>
+            </a>
+            <a
+              class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-white/60 pb-[13px] pt-4"
+              href="#"
+            >
+              <p class="text-sm font-bold leading-normal tracking-wide">New</p>
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1">
+        <!-- Sort controls -->
+        <div class="flex items-center justify-between px-4 py-4">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-sm text-brand-soft-green">sort</span>
+            <p class="text-white text-sm font-medium">124 Items</p>
+          </div>
+
+          <div class="flex flex-wrap items-end gap-4">
+            <label class="flex flex-col min-w-32 flex-1">
+              <select
+                class="custom-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-full text-white focus:outline-0 focus:ring-2 focus:ring-primary border border-border-dark bg-white/5 h-10 px-4 pr-10 text-sm font-medium leading-normal"
+              >
+                <option class="bg-brand-deep" value="price_asc">Price: Low to High</option>
+                <option class="bg-brand-deep" value="price_desc">Price: High to Low</option>
+                <option class="bg-brand-deep" value="name_asc">Name: A to Z</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- ImageGrid -->
+        <div class="grid grid-cols-2 gap-4 p-4">
+          <!-- Product 1 -->
+          <div class="flex flex-col gap-2 pb-3 group">
+            <div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl border border-border-dark bg-surface-dark">
+              <div
+                class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAAlYArn5DtJ3Zxfp5smqy1eptl3XS6YK0USE-KSc22HVFbpUI0xwXAKvwv6uM6yPinxO2cHRzipedX9BCiZZZ3SFozA4WDEEuSAgluEkh-VtvBOdBbkKNrUzkXJA1Yg7btvTCs8vyq54bqG8RrfEyBtRRhsJ5FktyoIxuKpCj1yuWPX_ncRqDUuTM_qeZz6__brsa4xAcMGkED1ptM_5CYvRxUF3O83Hku7YItA8aoY9YpR0CnxA0soUaTZXDfokXWDY9V0jkMMfw");'
+              ></div>
+              <button
+                class="absolute top-2 right-2 size-8 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="px-1">
+              <p class="text-white text-sm font-semibold leading-tight">Linen Shirt</p>
+              <div class="flex items-center justify-between mt-1">
+                <p class="text-brand-gold text-sm font-medium">$120.00</p>
+                <p class="text-brand-soft-green/80 text-[10px] font-bold uppercase tracking-wider">New Arrival</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="flex flex-col gap-2 pb-3 group">
+            <div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl border border-border-dark bg-surface-dark">
+              <div
+                class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0yntsOG_ZPhzbEnvfyoIFwECpK_4SvUvddKF11e4A1gKhJ0467Z6KGFv8fNgiXDc3QyHaWLheXikuOjVSPGJ8tZPGnnKGxCHq7SA87wZqs-kRGa2ukIQpw5Zg7o04_8RaDNsJugraF7_3Al01ZJXFG1PjlUY-p7TNd1UjyOFcpQZjUXYBuhLWrkQXNMiDhVWKYF80aJ_ViAA-QNafLUWLdbLRhHHBuC6nmWAkwJY8Yf52fDO9NsgEgl5PNvHpP_de7RFd4LAonxJe");'
+              ></div>
+              <button
+                class="absolute top-2 right-2 size-8 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center text-primary"
+              >
+                <span class="material-symbols-outlined text-[18px] fill-current">favorite</span>
+              </button>
+            </div>
+            <div class="px-1">
+              <p class="text-white text-sm font-semibold leading-tight">Silk Scarf</p>
+              <div class="flex items-center justify-between mt-1">
+                <p class="text-brand-gold text-sm font-medium">$85.00</p>
+                <p class="text-brand-soft-green/80 text-[10px] font-bold uppercase tracking-wider">Popular</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="flex flex-col gap-2 pb-3 group">
+            <div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl border border-border-dark bg-surface-dark">
+              <div
+                class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9VlteClRtuuNFoakxwrRkkmz7bn1VrF0vdj-0FvZDA5X5he53aSLHGqjmz7uW2l_8qnR3peE4wbwQaz6Qtd025pkTNJI2SwUpdeaHICgvGWlMqnQZ1-SJcx80RBF74FZ6i6YGgqphwyu2CbubMbcjLVf2EUWzHTglKCjOGFSUo7yFyBluVwvEt4LMTLJGaw1CeXtSbsIEtKPlQIdAhCGHUBy7yPEkI9kuS6-rr2SoS6Vlfgs5eK5QQc-JdcolK_mtdhdTzTQ5JEdt");'
+              ></div>
+              <button
+                class="absolute top-2 right-2 size-8 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="px-1">
+              <p class="text-white text-sm font-semibold leading-tight">Leather Belt</p>
+              <div class="flex items-center justify-between mt-1">
+                <p class="text-brand-gold text-sm font-medium">$60.00</p>
+                <p class="text-brand-soft-green/80 text-[10px] font-bold uppercase tracking-wider">Best Seller</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="flex flex-col gap-2 pb-3 group">
+            <div class="relative w-full aspect-[3/4] overflow-hidden rounded-xl border border-border-dark bg-surface-dark">
+              <div
+                class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-500 group-hover:scale-105"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbDpBNuOZLpz3dRgN66mvedRlrS_ppGxcT-LTnWB7WMRiIzsKwJuvUG7P8QLzeZca9AXnmfPj8ZNnAkerwlKaAy9SE5tnG-r5agS_TD-q6VXfG_hpi4lNP3YjdD8A9z_far32XbK0dYTyXJtzt8kVUzZ9oXsWcfA2lv4XWsteg7xdfCxO0fUZjgpoN4zTcI8RW2dMSUZ80Ldsek6sdOSuceyTd5esSsCUoH5YEgnBBvrRoJ2cm-OQHsdjPkOhG2aJotJot9f3fpu7w");'
+              ></div>
+              <button
+                class="absolute top-2 right-2 size-8 bg-black/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="px-1">
+              <p class="text-white text-sm font-semibold leading-tight">Wool Trousers</p>
+              <div class="flex items-center justify-between mt-1">
+                <p class="text-brand-gold text-sm font-medium">$150.00</p>
+                <p class="text-brand-soft-green/80 text-[10px] font-bold uppercase tracking-wider">New Arrival</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spacer for bottom nav -->
+        <div class="h-24"></div>
+      </main>
+
+      <!-- BottomNavBar -->
+      <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] z-50">
+      <!-- ✅ BottomNavBar (exactly as your other screens) -->
+      <div
+        class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-brand-deep/90 backdrop-blur-lg border-t border-white/10 px-8 py-4 flex justify-between items-center z-50"
+      >
+        <a href="index.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+          </button>
+        </a>
+        <a href="shop.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">search</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Shop</span>
+          </button>
+        </a>
+
+        <a href="cart.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Cart</span>
+          </button>
+        </a>
+
+        <!-- Active tab: Account -->
+         <a href="account.html">
+           <button class="text-primary flex flex-col items-center gap-1">
+             <span class="material-symbols-outlined">person</span>
+             <span class="text-[10px] font-bold uppercase tracking-widest">Account</span>
+           </button>
+         </a>
+      </div>
+
+      <!-- Screen Spacer for scroll content if needed -->
+      </nav>
+    </div>
+  </body>
+</html>

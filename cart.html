@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Calidad Vannes - Empty Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#11d452",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-effect {
+            background: rgba(17, 212, 82, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(17, 212, 82, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 border-b border-primary/10">
+<div class="flex items-center justify-between max-w-md mx-auto">
+<div class="flex items-center">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">chevron_left</span>
+</button>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold tracking-tight">Calidad Vannes</h2>
+<div class="flex items-center justify-end">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">more_horiz</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-12 max-w-md mx-auto w-full">
+<!-- EmptyState Illustration Wrapper -->
+<div class="relative w-full max-w-[280px] aspect-square flex items-center justify-center mb-8">
+<!-- Decorative Glow -->
+<div class="absolute inset-0 bg-primary/20 blur-[60px] rounded-full"></div>
+<!-- Abstract Luxury Illustration -->
+<div class="relative z-10 w-full h-full flex items-center justify-center rounded-xl overflow-hidden bg-gradient-to-br from-primary/30 to-background-dark border border-primary/20" data-alt="Stylized minimalist shopping bag with green glow">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-7xl md:text-8xl opacity-80 mb-4">shopping_bag</span>
+<div class="flex gap-2">
+<div class="size-2 rounded-full bg-primary/40 animate-pulse"></div>
+<div class="size-2 rounded-full bg-primary/60"></div>
+<div class="size-2 rounded-full bg-primary/40 animate-pulse"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- EmptyState Content -->
+<div class="text-center space-y-4 max-w-xs">
+<h1 class="text-2xl font-bold text-slate-900 dark:text-white tracking-tight">Your Collection is Empty</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                Discover our latest luxury arrivals and curated boutique selections. Your next statement piece is waiting.
+            </p>
+</div>
+<!-- CTA Section -->
+<div class="mt-10 w-full space-y-3">
+<button class="w-full h-14 bg-primary text-background-dark font-bold rounded-full flex items-center justify-center gap-2 hover:opacity-90 active:scale-95 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">explore</span>
+<span>Browse Products</span>
+</button>
+<button class="w-full h-14 bg-primary/10 text-primary font-semibold rounded-full flex items-center justify-center gap-2 border border-primary/20 hover:bg-primary/20 transition-all">
+<span>View My Wishlist</span>
+</button>
+</div>
+</main>
+      <!-- ✅ BottomNavBar (exactly as your other screens) -->
+      <div
+        class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-brand-deep/90 backdrop-blur-lg border-t border-white/10 px-8 py-4 flex justify-between items-center z-50"
+      >
+        <a href="index.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+          </button>
+        </a>
+        <a href="shop.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">search</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Shop</span>
+          </button>
+        </a>
+
+        <a href="cart.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Cart</span>
+          </button>
+        </a>
+
+        <!-- Active tab: Account -->
+         <a href="account.html">
+           <button class="text-primary flex flex-col items-center gap-1">
+             <span class="material-symbols-outlined">person</span>
+             <span class="text-[10px] font-bold uppercase tracking-widest">Account</span>
+           </button>
+         </a>
+      </div>
+
+      <!-- Screen Spacer for scroll content if needed -->
+<div class="h-24"></div>
+</body></html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Calidad Vannes - Home (Dark Mode)</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#11d452", // Theme green
+              "brand-deep": "#0D1F1A", // Deep green background
+              "brand-gold": "#D4AF37", // Gold accent
+              "brand-soft-green": "#88B04B", // Light green accent
+              "background-light": "#f6f8f6",
+              "background-dark": "#0D1F1A",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+      .gold-gradient-text {
+        background: linear-gradient(to right, #d4af37, #f9e29b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+
+  <body class="bg-brand-deep text-white min-h-screen">
+    <!-- ✅ Added max width + center + shadow to match light version -->
+    <div
+      class="relative flex h-auto min-h-screen w-full max-w-[480px] mx-auto flex-col bg-brand-deep group/design-root overflow-x-hidden shadow-sm"
+    >
+      <!-- TopAppBar -->
+      <div
+        class="flex items-center bg-brand-deep/80 backdrop-blur-md sticky top-0 z-50 p-4 pb-2 justify-between border-b border-white/10"
+      >
+        <div class="text-brand-gold flex size-12 shrink-0 items-center" data-icon="diamond">
+          <span class="material-symbols-outlined text-3xl">diamond</span>
+        </div>
+        <h2
+          class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-display"
+        >
+          Calidad Vannes
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 bg-transparent text-brand-gold gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <div class="text-brand-gold" data-icon="light_mode">
+              <span class="material-symbols-outlined">light_mode</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="px-4">
+        <!-- HeadlineText -->
+        <div class="relative flex flex-col bg-brand-deep">
+          <h1
+            class="text-white tracking-tight text-[32px] font-extrabold leading-tight text-left pb-1 pt-8 font-display"
+          >
+            Welcome to <span class="gold-gradient-text">Calidad Vannes</span>
+          </h1>
+        </div>
+
+        <!-- BodyText -->
+        <div class="relative flex flex-col bg-brand-deep">
+          <p class="text-brand-soft-green text-lg font-medium leading-normal pb-6 pt-1">
+            Premium quality, simple ordering
+          </p>
+        </div>
+
+        <!-- Product Cards List -->
+        <div class="flex flex-col gap-6 pb-24">
+          <!-- Product Card 1 -->
+          <div class="@container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.4)] bg-white/5 border border-white/10 overflow-hidden"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnSaA_3Q_6EG2NiP57m6DsNzEOPuBCa2SSaTkQsAaBZK2USLJSRwmMAg-HsTsZv6Q8qiTg1VXvzNGtfHzKwy7uiv78lDc34hXSR68t746FKgYbjVs4rM9EPUx7PHgaGKRlL16ro60cqvWJ5IT61eoHAQgeGTokgEYIeenUYhDh5JHH4NaLloamWuYroRhnCwqCRM5gTNc4JtxwUc2AL4rp3ZRsOICtauh30OtYhc8X-G39u7Qz7bKTmINXIx67wfnqm8pMiI9eLLUz");'
+              ></div>
+              <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-5 px-5">
+                <p class="text-white text-xl font-bold leading-tight tracking-tight">Limited Edition Silk Scarf</p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col">
+                    <p class="text-brand-gold text-2xl font-bold leading-normal">$120.00</p>
+                    <p class="text-brand-soft-green text-sm font-medium leading-normal uppercase tracking-wider">
+                      Hand-crafted excellence
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[110px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-brand-deep text-sm font-bold leading-normal transition-transform active:scale-95"
+                  >
+                    <span class="truncate">View details</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="@container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.4)] bg-white/5 border border-white/10 overflow-hidden"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBG5OZchPRiycC8sxUhFgbvty5_aq5H4JBvWE-eJEvCsH9daZf0m4lSE1u5WiEI7UVoEtuxdJH9Sd6t-jiSWolKA0VA7zREYo8UypdKnFjE8ymrkR32u_j7D2oYj9xzl_cPxoMsOIXra7wekv0A_QJ5st21nSs15GZeu6vWJjagol8Xo6sXDLi7PTswy9exVoeHZJiFDBIdpy3xDgQNVxlvYbOBeQxa6oSbQ6mK9X2tbJK4A7xcctEJjblRQDNMsUL7Z0eUEoJ016s4");'
+              ></div>
+              <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-5 px-5">
+                <p class="text-white text-xl font-bold leading-tight tracking-tight">Gold-Plated Cufflinks</p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col">
+                    <p class="text-brand-gold text-2xl font-bold leading-normal">$85.00</p>
+                    <p class="text-brand-soft-green text-sm font-medium leading-normal uppercase tracking-wider">
+                      The perfect accent
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[110px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-brand-deep text-sm font-bold leading-normal transition-transform active:scale-95"
+                  >
+                    <span class="truncate">View details</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="@container">
+            <div
+              class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.4)] bg-white/5 border border-white/10 overflow-hidden"
+            >
+              <div
+                class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUKCkKl4IjH_X6FlToY0HAzpeHKnnrN3Z7uuJomU-cqtm1k2R5sO46whUgZIcp6OMq2yqQOO9agAZ0b2vW5FPhnWP1o0kG2X41_baZkvpr_kO8_rFisMx-jMinpxAI9-u3CgSiZkxsFry2_vqs9Y-tw4ciX-MDLjMklH9y0GKyuEELAl_o0vvCJHulv3vZZkr8NBP9D8jxss5xw6tUU1kSAvu92Tw5IsnZzN92RrC7mwKhdIALElpM_7Zxw-UGVyDTHDOV1dYynWKa");'
+              ></div>
+              <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 py-5 px-5">
+                <p class="text-white text-xl font-bold leading-tight tracking-tight">Vannes Signature Scent</p>
+                <div class="flex items-end gap-3 justify-between mt-2">
+                  <div class="flex flex-col">
+                    <p class="text-brand-gold text-2xl font-bold leading-normal">$145.00</p>
+                    <p class="text-brand-soft-green text-sm font-medium leading-normal uppercase tracking-wider">
+                      Limited production
+                    </p>
+                  </div>
+                  <button
+                    class="flex min-w-[110px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-5 bg-primary text-brand-deep text-sm font-bold leading-normal transition-transform active:scale-95"
+                  >
+                    <span class="truncate">View details</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ Bottom Navigation centered to same max width as light version -->
+      <!-- ✅ BottomNavBar (exactly as your other screens) -->
+      <div
+        class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] bg-brand-deep/90 backdrop-blur-lg border-t border-white/10 px-8 py-4 flex justify-between items-center z-50"
+      >
+        <a href="index.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+          </button>
+        </a>
+        <a href="shop.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">search</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Shop</span>
+          </button>
+        </a>
+
+        <a href="cart.html">
+          <button class="text-white/50 flex flex-col items-center gap-1">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Cart</span>
+          </button>
+        </a>
+
+        <!-- Active tab: Account -->
+         <a href="account.html">
+           <button class="text-primary flex flex-col items-center gap-1">
+             <span class="material-symbols-outlined">person</span>
+             <span class="text-[10px] font-bold uppercase tracking-widest">Account</span>
+           </button>
+         </a>
+      </div>
+
+      <!-- Screen Spacer for scroll content if needed -->
+      <!-- ✅ Safe area spacer to prevent overlap with fixed nav -->
+      <div class="h-10 bg-brand-deep"></div>
+    </div>
+  </body>
+</html>
